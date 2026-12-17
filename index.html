@@ -152,17 +152,6 @@
       color: #0b2642;
     }
 
-    .buttons a.accent {
-      background: rgba(150, 229, 224, 0.18);
-      border-color: #96e5e0;
-      color: #d6faf7;
-    }
-
-    .buttons a.accent:hover {
-      background: rgba(150, 229, 224, 0.28);
-      color: #fff;
-    }
-
     /* Sticky Navigation */
     .nav {
       position: sticky;
@@ -207,6 +196,19 @@
       color: var(--muted);
       font-size: 1.02rem;
       max-width: 820px;
+    }
+
+    .motto {
+      margin-top: 16px;
+      padding: 12px 18px;
+      border-left: 3.5px solid var(--teal);
+      background: #ffffff;
+      border-radius: 0 10px 10px 0;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink);
+      max-width: 820px;
+      box-shadow: var(--shadow);
     }
 
     .small {
@@ -423,15 +425,6 @@
       flex-wrap: wrap;
     }
 
-    .inline-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 14px;
-      font-weight: 650;
-      font-size: 0.94rem;
-    }
-
     /* Footer */
     footer {
       text-align: center;
@@ -468,7 +461,7 @@
       .nav, .buttons, .noprint { display: none !important; }
       .wrap { padding: 0; }
       section { margin: 22px 0; }
-      .card, .chart, .job, .feature { box-shadow: none; break-inside: avoid; padding: 14px 16px; }
+      .card, .chart, .job, .feature, .motto { box-shadow: none; break-inside: avoid; padding: 14px 16px; }
       .badge, .tenure-pill, .fill { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
       footer { border-top: 1px solid #ccc; padding: 14px 0; }
     }
@@ -486,7 +479,6 @@
         <p class="meta">Pune, India · ~11.5 years of professional experience</p>
         <div class="buttons">
           <a href="#roles" class="primary">Explore Experience</a>
-          <a href="https://mig182.github.io/my_tools/" target="_blank" rel="noopener noreferrer" class="accent">View My Tools ↗</a>
           <a href="mailto:mihirgopiyani@gmail.com" title="mihirgopiyani@gmail.com" aria-label="Email mihirgopiyani@gmail.com">Email</a>
           <a href="https://github.com/mig182" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/mihir-gopiyani" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -516,6 +508,7 @@
     <section id="about">
       <h2>Bridging Enterprise Systems and Modern Engineering</h2>
       <p class="sub">Experienced across application analysis, design, development, testing, incident resolution, and production operations in <strong>Banking</strong>, <strong>Cards</strong>, <strong>Payments</strong>, and <strong>Life Insurance</strong>—alongside independent projects using Python, AI assistant tools, and scheduled data workflows.</p>
+      <p class="motto">If you know "What", then technology is just a "How".</p>
     </section>
 
     <section id="roles">
@@ -640,7 +633,6 @@
     <section id="tools">
       <div class="sectionhead">
         <h2>Tools Used</h2>
-        <a href="https://mig182.github.io/my_tools/" target="_blank" rel="noopener noreferrer" class="btn-secondary noprint">Explore My Public Tools ↗</a>
       </div>
       <p class="sub">Tools and platforms used across professional and independent projects. See each company below for its assignment-specific technology stack.</p>
 
@@ -728,6 +720,10 @@
         <div class="card">
           <h3>Applications &amp; Integration</h3>
           <p>APIs, XML, Supabase-backed data workflows, Streamlit, and GitHub.</p>
+        </div>
+        <div class="card">
+          <h3>Private Analytics Apps</h3>
+          <p>Built and deployed password-protected <strong>Streamlit</strong> dashboards for <strong>NSE market analysis</strong> (multi-timeframe price, volume &amp; delivery screening) and <strong>US portfolio tracking</strong> backed by PostgreSQL tables and views hosted on Supabase.</p>
         </div>
       </div>
       <div class="feature" style="margin-top: 18px;">
@@ -899,7 +895,6 @@
   <footer>
     © <span id="year"></span> Mihir Gopiyani ·
     <a href="mailto:mihirgopiyani@gmail.com" title="mihirgopiyani@gmail.com" aria-label="Email mihirgopiyani@gmail.com">Email</a> ·
-    <a href="https://mig182.github.io/my_tools/" target="_blank" rel="noopener noreferrer">My Tools</a> ·
     <a href="https://github.com/mig182" target="_blank" rel="noopener noreferrer">GitHub</a> ·
     <a href="https://www.linkedin.com/in/mihir-gopiyani" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   </footer>
